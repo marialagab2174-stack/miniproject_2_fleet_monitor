@@ -4,7 +4,7 @@
   <name>miniproject_2_fleet_monitor</name>
   <version>0.0.0</version>
   <description>TODO: Package description</description>
-  <maintainer email="marialagab2174@gmail..com">lagab-maria</maintainer>
+  <maintainer email="marialagab2174@gmail.com">lagab-maria</maintainer>
   <license>TODO: License declaration</license>
 
   <depend>rclpy</depend>

@@ -1,4 +1,4 @@
 fleet_monitor:
   ros__parameters:
     allowed_radius: 3.0
-    monitoring_frequency: 1.0
+    monitoring_frequency: 10.0
